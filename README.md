@@ -14,7 +14,7 @@ Turning raw retail transactions into clear business insights with **SQL Server**
  
 ## 🧭 About the Project
 
-Live Demo: aragrishah-retailanalytics.streamlit.app/
+Live Demo: [aragrishah-retailanalytics.streamlit.app/](https://aragrishah-retailanalytics.streamlit.app/)
  
 **StorePulse** is a complete retail analytics project built on the Superstore dataset. It covers the full journey of data:
  
