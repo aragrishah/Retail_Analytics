@@ -53,23 +53,41 @@ Turning raw retail transactions into clear business insights with **SQL Server**
 ## 🔄 Project Workflow
  
 ```text
-Superstore Excel dataset
-        |
-        v
-Data cleaning (notebook)  -->  SQL Server database (5 related tables)
-                                        |
-                                        v
-                          src/extract_data.py  -->  data/raw/*.csv
-                                        |
-                                        v
-                 EDA  -->  Sales Forecasting  -->  Anomaly Detection
-                                        |
-                                        v
-                       data/processed/ and data/exports/
-                                        |
-                        +---------------+---------------+
-                        v                               v
-                 Streamlit app (app.py)        Power BI (StorePulse.pbix)
+              Superstore Excel Dataset
+                         |
+                         v
+              Data Cleaning (Jupyter Notebook)
+                         |
+                         v
+             SQL Server (5 Related Tables)
+                         |
+                         v
+               src/extract_data.py
+                         |
+                         v
+                  data/raw/*.csv
+                         |
+                         v
+              Exploratory Data Analysis
+                         |
+              +----------+----------+
+              |                     |
+              v                     v
+       Sales Forecasting     Anomaly Detection
+              |                     |
+              v                     v
+       sales_forecast.csv   anomalous_transactions.csv
+              |                     |
+              +----------+----------+
+                         |
+                         v
+             Processed Data and Exports
+                         |
+                +--------+--------+
+                |                 |
+                v                 v
+          Streamlit App       Power BI Report
+             (app.py)         (StorePulse.pbix)
 ```
  
 ---
