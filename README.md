@@ -1,6 +1,5 @@
 <div align="center">
-# 📊 StorePulse
- 
+
 ### End-to-End Retail Analytics and Sales Intelligence Dashboard
  
 Turning raw retail transactions into clear business insights with **SQL Server**, **Python**, **Power BI** and **Streamlit**.
@@ -12,21 +11,6 @@ Turning raw retail transactions into clear business insights with **SQL Server**
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Isolation%20Forest-F7931E?logo=scikitlearn&logoColor=white)
  
 </div>
----
- 
-## 📌 Table of Contents
- 
-- [About the Project](#-about-the-project)
-- [Business Questions](#-business-questions)
-- [Tech Stack](#-tech-stack)
-- [Project Workflow](#-project-workflow)
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Key Findings](#-key-findings)
-- [Notes and Limitations](#-notes-and-limitations)
-- [Future Improvements](#-future-improvements)
 ---
  
 ## 🧭 About the Project
