@@ -1,6 +1,5 @@
 <div align="center">
-# 📊 StorePulse
- 
+
 ### End-to-End Retail Analytics and Sales Intelligence Dashboard
  
 Turning raw retail transactions into clear business insights with **SQL Server**, **Python**, **Power BI** and **Streamlit**.
@@ -12,22 +11,6 @@ Turning raw retail transactions into clear business insights with **SQL Server**
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Isolation%20Forest-F7931E?logo=scikitlearn&logoColor=white)
  
 </div>
----
- 
-## 📌 Table of Contents
- 
-- [About the Project](#-about-the-project)
-- [Business Questions](#-business-questions)
-- [Tech Stack](#-tech-stack)
-- [Project Workflow](#-project-workflow)
-- [Features](#-features)
-- [Screenshots](#-screenshots)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Key Findings](#-key-findings)
-- [Notes and Limitations](#-notes-and-limitations)
-- [Future Improvements](#-future-improvements)
----
  
 ## 🧭 About the Project
  
@@ -70,23 +53,41 @@ Turning raw retail transactions into clear business insights with **SQL Server**
 ## 🔄 Project Workflow
  
 ```text
-Superstore Excel dataset
-        |
-        v
-Data cleaning (notebook)  -->  SQL Server database (5 related tables)
-                                        |
-                                        v
-                          src/extract_data.py  -->  data/raw/*.csv
-                                        |
-                                        v
-                 EDA  -->  Sales Forecasting  -->  Anomaly Detection
-                                        |
-                                        v
-                       data/processed/ and data/exports/
-                                        |
-                        +---------------+---------------+
-                        v                               v
-                 Streamlit app (app.py)        Power BI (StorePulse.pbix)
+              Superstore Excel Dataset
+                         |
+                         v
+              Data Cleaning (Jupyter Notebook)
+                         |
+                         v
+             SQL Server (5 Related Tables)
+                         |
+                         v
+               src/extract_data.py
+                         |
+                         v
+                  data/raw/*.csv
+                         |
+                         v
+              Exploratory Data Analysis
+                         |
+              +----------+----------+
+              |                     |
+              v                     v
+       Sales Forecasting     Anomaly Detection
+              |                     |
+              v                     v
+       sales_forecast.csv   anomalous_transactions.csv
+              |                     |
+              +----------+----------+
+                         |
+                         v
+             Processed Data and Exports
+                         |
+                +--------+--------+
+                |                 |
+                v                 v
+          Streamlit App       Power BI Report
+             (app.py)         (StorePulse.pbix)
 ```
  
 ---
@@ -209,56 +210,6 @@ StorePulse/
     └── sql/
 ```
  
----
- 
-## 🚀 Getting Started
- 
-### Prerequisites
-- Python 3.13 (or a compatible version)
-- SQL Server Express with **ODBC Driver 18 for SQL Server** (only needed to re-extract data)
-- Power BI Desktop (only needed to open the `.pbix` report)
-### 1. Clone the repository
-```bash
-git clone https://github.com/<your-username>/StorePulse.git
-cd StorePulse
-```
- 
-### 2. Create and activate a virtual environment
-Windows (PowerShell):
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-macOS / Linux:
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
- 
-### 3. Install dependencies
-```bash
-pip install -r requirements.txt
-```
- 
-### 4. Run the Streamlit app
-The CSV files the app needs are already included, so you can run it straight away:
-```bash
-python -m streamlit run app.py
-```
-Then open **http://localhost:8501** in your browser.
- 
-### 5. (Optional) Re-extract data from SQL Server
-Update the server and database names in `src/database.py` if needed, then run from the project root:
-```bash
-python src/extract_data.py
-```
- 
-### 6. (Optional) Run the notebooks
-Open the `notebooks/` folder in Jupyter or VS Code and run them in this order:
-1. `superstore_data_cleaning.ipynb`
-2. `01_EDA.ipynb`
-3. `02_Sales_Forecasting.ipynb`
-4. `03_Anomaly_Detection.ipynb`
 ---
  
 ## 💡 Key Findings
